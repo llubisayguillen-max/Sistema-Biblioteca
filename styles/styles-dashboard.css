@@ -1,0 +1,67 @@
+/*franja */
+.bg-franja, h5{
+
+    margin-top: 20px;
+    background-color: #0d6efd;
+    color: #fff;
+    padding: 1rem 2rem;
+    text-align: center; 
+}
+
+.bg-franja h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Cards*/
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.card-body h5 {
+    margin-top: 1rem;
+}
+
+/* Footer */
+.footer {
+    margin-top: 20px;
+    background-color: #0d6efd;
+    color: #fff;
+    padding: 1.5rem 0; 
+    text-align: center; 
+}
+
+.footer a {
+    text-decoration: none;
+    color: inherit;
+    margin: 0 0.5rem;
+}
+
+.footer a:hover {
+    opacity: 0.8;
+}
+
+.footer .d-flex {
+    flex-wrap: wrap; /* hace que los elementos bajen de línea */
+    justify-content: center;
+    align-items: center;
+    gap: 1rem; /* Espaciado entre elementos */
+}
+
+.footer h4 {
+    margin-bottom: 0.5rem; /* Espacio debajo del título */
+}
+
+.footer p {
+    margin-bottom: 0; /* Evita margen extra en el pie */
+}
